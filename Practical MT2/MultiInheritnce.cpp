@@ -16,7 +16,7 @@ public:
 class Student : public Person {
 protected:
     int rollNo;
-    float marks;
+    int marks;
 
 public:
     void getDetails() {
@@ -39,9 +39,9 @@ public:
         cout << "Marks: " << marks << endl;
 
         if (marks >= 40)
-            cout << "Result: Pass" << endl;
+            cout << "Pass" << endl;
         else
-            cout << "Result: Fail" << endl;
+            cout << "Fail" << endl;
     }
 };
 
